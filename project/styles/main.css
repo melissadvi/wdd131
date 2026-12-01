@@ -1,0 +1,98 @@
+:root {
+    --navy: #14213d;
+    --mist: #f5f7fb;
+    --crimson: #b3202a;
+    --ink: #1c1c28;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--mist);
+    color: var(--ink);
+    font-family: "Open Sans", sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2{
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--navy);
+    color: var(--mist);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+nav {
+    background-color: var(--navy);
+    border-top: 1px solid var(--mist);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    list-style: none;
+}
+
+nav a {
+    color: var(--mist);
+    font-weight: 600;
+    padding: 0.75rem;
+    display: inline-block;
+}
+
+a[aria-current="page"] {
+    background-color: var(--mist);
+    color: var(--navy);
+    text-decoration: none;
+    border-radius: 0.25rem;
+}
+
+main {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+main a {
+    color: var(--crimson);
+    font-weight: 600;
+}
+
+footer {
+    background-color: var(--navy);
+    color: var(--mist);
+    text-align: center;
+    padding: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: var(--mist);
+    font-weight: 600;
+}
+
+@media (min-width: 48rem) {
+    nav ul {
+        justify-content: center;
+    }
+}
