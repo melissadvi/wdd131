@@ -2,6 +2,7 @@
     --navy: #14213d;
     --mist: #f5f7fb;
     --crimson: #b3202a;
+    --crimson-text: #8c171f;
     --ink: #1c1c28;
 }
 
@@ -101,7 +102,7 @@ main h2 {
 }
 
 main a {
-    color: var(--crimson);
+    color: var(--crimson-text);
     font-weight: 600;
 }
 
@@ -163,7 +164,7 @@ th {
 }
 
 .crossover-badge {
-    color: var(--crimson);
+    color: var(--crimson-text);
     font-weight: 600;
 }
 
@@ -190,12 +191,12 @@ th {
 }
 
 .error-text {
-    color: var(--crimson);
+    color: var(--crimson-text);
     font-weight: 600;
 }
 
 .success-text {
-    color: var(--navy);
+    color: var(--crimson-text);
     font-weight: 600;
 }
 
