@@ -28,13 +28,46 @@
     </nav>
     <main>
         <section>
-            tobey maguire
-        </section>
-        <section>
-            andrew garfield
-        </section>
-        <section>
-            tom holland
+            <h2>Spider-Man Movies</h2>
+            <p>Explore the different movie versions of Spider-Man and how they compare to each other.</p>
+            <div class="filters">
+                <div>
+                    <label for="actor-filter">Actor</label>
+                    <select id="actor-filter">
+                        <option value="">All</option>
+                        <option value="Tobey Maguire">Tobey Maguire</option>
+                        <option value="Andrew Garfield">Andrew Garfield</option>
+                        <option value="Tom Holland">Tom Holland</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="universe-filter">Universe
+                    <select id="universe-filter">
+                        <option value="all">All universes</option>
+                    </select>
+                    </label>
+                </div>
+                <div>
+                    <label for="sort-order">Sort by year</label>
+                    <select id="sort-order">
+                        <option value="asc">Oldest first</option>
+                        <option value="desc">Newest first</option>
+                    </select>
+                </div>
+            </div>
+            <table>
+                <caption>Spider-Man movies by actor and universe</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Watched</th>
+                        <th scope="col">Title</th>
+                        <th scope="col">Year</th>
+                        <th scope="col">Actor</th>
+                        <th scope="col">Universe</th>
+                    </tr>
+                </thead>
+                <tbody id="movies-list"></tbody>
+            </table>
         </section>
     </main>
     <footer>

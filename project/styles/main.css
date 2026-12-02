@@ -64,15 +64,144 @@ a[aria-current="page"] {
     border-radius: 0.25rem;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
 main {
     max-width: 60rem;
     margin: 0 auto;
     padding: 1rem;
 }
 
+main section {
+    margin-bottom: 2rem;
+}
+
+main h2 {
+    color: var(--navy);
+    border-bottom: 3px solid var(--crimson);
+    padding-bottom: 0.25rem;
+}
+
+.actors {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--crimson);
+    color: var(--mist);
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.25rem;
+    text-decoration: none;
+}
+
 main a {
     color: var(--crimson);
     font-weight: 600;
+}
+
+.filters {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.filters label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.filters select,
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--navy);
+    border-radius: 0.25rem;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #ffffff;
+    color: var(--ink);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+caption {
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+th,
+td {
+    padding: 0.75rem;
+    border: 1px solid #d4dbe8;
+    text-align: left;
+}
+
+th {
+    background-color: var(--navy);
+    color: var(--mist);
+}
+
+.cast-note {
+    display: block;
+    font-size: 0.875rem;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.crossover-badge {
+    color: var(--crimson);
+    font-weight: 600;
+}
+
+.cards-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #d4dbe8;
+    border-radius: 0.25rem;
+    padding: 1rem;
+}
+
+.contact-form {
+    display: grid;
+    gap: 1rem;
+    max-width: 36rem;
+}
+
+#clear-messages-btn {
+    margin-top: 1rem;
+}
+
+.error-text {
+    color: var(--crimson);
+    font-weight: 600;
+}
+
+.success-text {
+    color: var(--navy);
+    font-weight: 600;
+}
+
+:focus-visible {
+    outline: 3px solid var(--crimson);
+    outline-offset: 2px;
 }
 
 footer {
@@ -94,5 +223,17 @@ footer a {
 @media (min-width: 48rem) {
     nav ul {
         justify-content: center;
+    }
+
+    .actors {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .filters {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
