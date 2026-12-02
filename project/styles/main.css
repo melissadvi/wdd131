@@ -4,6 +4,7 @@
     --crimson: #b3202a;
     --crimson-text: #8c171f;
     --ink: #1c1c28;
+    --green: #128d5c;
 }
 
 * {
@@ -196,7 +197,7 @@ th {
 }
 
 .success-text {
-    color: var(--crimson-text);
+    color: var(--green);
     font-weight: 600;
 }
 
